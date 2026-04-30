@@ -1,4 +1,4 @@
-package usuario
+package models
 
 import (
 	"time"
