@@ -24,4 +24,3 @@ type Configuracion struct {
 	CreadoEn             time.Time `json:"creado_en"`
 	ActualizadoEn        time.Time `json:"actualizado_en"`
 }
-

@@ -4,15 +4,16 @@ import (
 	"time"
 )
 
+
 type Notificacion struct {
-	IDNotificacion      int       `db:"id_notificaciones"      json:"id_notificacion"`
-	IDUsuario           int       `db:"id_usuarios"            json:"id_usuario"`
-	IDTipoNotificacion  int       `db:"id_tipo_notificacion"   json:"id_tipo_notificacion"`
-	Titulo              string    `db:"titulo"                 json:"titulo"`
-	Cuerpo              *string   `db:"cuerpo"                 json:"cuerpo,omitempty"`
-	Leida               bool      `db:"leida"                  json:"leida"`
-	URLDestino          *string   `db:"url_destino"            json:"url_destino,omitempty"`
-	Activo              bool      `db:"activo"                 json:"activo"`
-	CreadoEn            time.Time `db:"creado_en"              json:"creado_en"`
-	ActualizadoEn       time.Time `db:"actualizado_en"         json:"actualizado_en"`
+	IDNotificacion int       `json:"id_notificacion"`
+	IDUsuario      int       `json:"id_usuario"`
+	IDTipo         int       `json:"id_tipo"`   
+	Titulo         string    `json:"titulo"`
+	Cuerpo         *string   `json:"cuerpo,omitempty"`
+	Leida          bool      `json:"leida"`
+	URLDestino     *string   `json:"url_destino,omitempty"`
+	Activo         bool      `json:"activo"`
+	CreadoEn       time.Time `json:"creado_en"`
+	ActualizadoEn  time.Time `json:"actualizado_en"`
 }
