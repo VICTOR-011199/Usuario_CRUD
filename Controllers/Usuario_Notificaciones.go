@@ -93,7 +93,7 @@ func UpdateNotificacion(w http.ResponseWriter, r *http.Request) {
 	json.NewDecoder(r.Body).Decode(&c)
 
 	_, err := config.DB.Exec("UPDATE Notificacion SET id_usuario = $1, id_tipo_notificacion = $2, titulo = $3, cuerpo =$4, leida =$5, url_destino =$6, activo creado_en =$7, actualizado_en =$8 WHERE id_reporte = $9",
-		c.IDNotificacion, &c.IDUsuario, &c.IDTipoNotificacion, &c.Titulo, &c.Cuerpo, &c.Leida, &c.URLDestino, &c.Activo, &c.CreadoEn, &c.ActualizadoEn)
+		c.IDNotificacion, &c.IDUsuario, &c.IDTipoNotificacion, &c.Titulo, &c.Cuerpo, &c.Leida, &c.URLDestino, &c.Activo, &c.CreadoEn, &c.ActualizadoEn, id)
 	if err != nil {
 		responseJSON(w, 500, map[string]string{"error": err.Error()})
 		return
